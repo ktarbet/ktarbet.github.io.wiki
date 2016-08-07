@@ -2,19 +2,19 @@
 ## Karl and Tiffany's notes on: Lawrence Valdez 4H Clinic - August 6, 2016
 
 
-This was an awesome clinic!  There was so much learning we decided to write down the key parts. 
+This was an awesome clinic!  There was so much learning we decided to write down the key parts.
 
 
 Lawrence started by introducing himself and the ring steward.   Lawrence learned horsemanship from:  
 
-  * His Dad was a trainer -- big start at a young age.
+  * His Dad at a young age.
   * King Ranch
   * Pat Parelli
-  * Clinton Anderson.
+  * Clinton Anderson
   
 Lawrence Valdez is a professional horse trainer and Judge. He lives in Rupert Idaho.
   
-Working with a horse is like dancing with a partner -- you need to relate to being lead through a pattern. To get his horsemanship degree Lawrence was required to take three semester of dance classes to help relate to working with a partner.  You appreciate a good partner that can help lead and understand the problems with a partner that trips around.  This helps you see the horse's perspective while being the leader.
+Working with a horse is like dancing with a partner -- you need to relate to being lead through a pattern. To get his horsemanship degree Lawrence was required to take three semester of dance classes to help relate to working with a partner.  You appreciate a good partner that can lead; and understand the problems with a partner that trips around.  This helps you see the horse's perspective while leading.
 
 The Clinic had these parts:
 
@@ -22,12 +22,14 @@ The Clinic had these parts:
  * Equitation 
  * Reining
 
-Throughout the clinic Lawrence taught that this is all is all about painting a pretty picture. The overall picture is a BIG deal. Equitation and showmanship are traditionally more so judged on the rider/handler. But you and your horse must be a good team to achieve a great picture.
+Throughout the clinic Lawrence taught that this is all is all about painting a pretty picture. The overall picture is a BIG deal. Equitation and showmanship are traditionally more so judged on the rider/handler. But you and your horse must be a good team to achieve a great picture. 
+
+Because this is a clinic we heard him say many times "it is OK to make mistakes", and "I'm not picking on anyone, just trying to help everyone learn".  At times he would tell the youth what color ribbon they would have received, if this were a real event, and why.
 
 ## Showmanship 
 Showmanship is all done on the ground - none in the saddle.   According to Valdez You and your Horse must be well groomed.  You need to see the judge and the judge needs to see you. Showmanship is all about judging you and not much of the horse. Your number must be visible.
 
-Follow the quarter system while a judge inspects your horse.  You are always looking at the judge and move into the quadrant of the horse next to where the judge is.   Imagine a line extending along the back of the horse.   When the judge crosses that line you need to be moving with him -- so now you are dancing with your horse and with the judge.  When the judge is near the front of the horse you move to the opposite side -- when he is near the back of the horse you are on the same side (cross with the judge).  Lawrence was very helpful and had fun teaching the youth this dance.
+Valdez leads the Dance as he inspects your horse.  You are always looking at the judge and move so the Judge can see both you and horse, never blocking the Judges view of the horse.  Imagine a line extending along the back of the horse.   When the judge crosses that line you need to be moving with him, so you are dancing with your horse and with the judge.  When the judge is near the front of the horse you move to the opposite side.  When he is near the back of the horse you are on the same side (cross with the judge).  Lawrence was very helpful and had fun teaching the youth this dance. 
 
 Some tips:
 
@@ -41,7 +43,8 @@ Some tips:
  * pick your battles - it is ok to lose 1/2 point you can make up somewhere else
  * Never hide behind your horse (keep your eyes on the judge step away from the horse)
  * turn into the horse so the horse is moving away from you
- * stand far enough in front so he can see your whole horse.
+ * stand far enough in front so he can see your whole horse
+ * hold the lead rope with arms extended 90 degrees out (preferred) or next to your stomach
   
  
 ## Equitation 
