@@ -5,7 +5,7 @@
 This was an awesome clinic!  There was so much learning we decided to write down the key parts.
 
 
-Lawrence started by introducing himself and the ring steward.   Lawrence learned horsemanship from:  
+Lawrence started by introducing himself and the ring steward (John).   Lawrence learned horsemanship from:  
 
   * His Dad at a young age.
   * King Ranch
